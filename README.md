@@ -1,8 +1,8 @@
 # Harbor Kick — Gulls vs Foxes
 
-[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![rank](https://make.fun/badge/816624/harbor-kick/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![reward](https://make.fun/badge/816624/harbor-kick/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/816624/harbor-kick/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/816624/harbor-kick/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 A complete, original 5-a-side soccer game that plays offline in desktop Chrome from its
 own static files. You captain the teal **Gulls** against the orange **Foxes** at the old
